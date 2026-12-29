@@ -1,0 +1,4 @@
+# 同时作用于复刻机与 ID 制造台。默认只开放本附属 ID，复刻机另接受普通无元数据的原版物品。
+# 开放外部物品前请审查其他附属的特殊物品、经济与研究限制。
+allow-external-items: false
+copier-blacklist: []

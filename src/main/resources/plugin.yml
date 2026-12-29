@@ -1,0 +1,4 @@
+name: MomoTech
+version: '9-legacy.2'
+main: port.momotech.MomoTech
+depend: [Slimefun]
